@@ -1,0 +1,77 @@
+# Floorplanner — constraint weight configuration
+#
+# cost = lambda_outline    * OutlineConstraint
+#      + lambda_wirelength * WirelengthConstraint
+#      + lambda_tsv        * TSVConstraint        (soft penalty)
+#      + lambda_thermal    * ThermalConstraint
+#
+# OutlineConstraint      : bboxArea + 10x overflow penalty (guides SA toward feasibility)
+# WirelengthConstraint   : HPWL across all nets
+# TSVConstraint          : inter-layer connections — soft penalty (separate from hard bound)
+# ThermalConstraint      : sum z*module_area per layer (0 for single-layer)
+#
+# hard_outline:
+#   0 = soft only (overflow penalty; SA may accept outline violations)
+#   1 = hard + soft: once current state is feasible, violations are always rejected
+#
+# target_utilization:
+#   Fraction of each layer's outline area that modules should fill.
+#   Used when num_layers = 0 to auto-compute K = ceil(total_module_area /
+#   (outline_w * outline_h * target_utilization)).  Range (0, 1].
+#
+# num_layers:
+#   0  = auto-compute K from module area, outline, and target_utilization
+#   >0 = use exactly this many layers for every benchmark
+#
+# ── Hard constraint options (Lu et al. 2013 abstraction) ──────────────────────
+#
+# use_hard_tsv:
+#   0 = disabled (TSV only penalised via lambda_tsv soft weight)
+#   1 = enable HardTSVConstraint: TSV_count <= max_tsv
+#       SA rejects moves that violate this bound once current state is TSV-feasible
+#
+# max_tsv:
+#   N0 from the paper — hard upper bound on TSV count
+#   Ignored when use_hard_tsv = 0
+#
+# use_critical_wirelength:
+#   0 = disabled
+#   1 = enable CriticalWirelengthConstraint: max_net_HPWL <= max_critical_wirelength
+#
+# max_critical_wirelength:
+#   L0 from the paper — hard upper bound on the longest net HPWL
+#   Ignored when use_critical_wirelength = 0
+#
+# run_constraint_sweep:
+#   1 = sweep max_tsv over {50, 100, 200, max_tsv} (requires use_hard_tsv = 1)
+#       Each sweep point produces separate CSV rows and .out files (_t<bound> suffix)
+
+lambda_outline      = 1.0
+lambda_wirelength   = 0.1
+lambda_tsv          = 10.0
+lambda_thermal      = 0.5
+
+hard_outline        = 1
+target_utilization  = 0.85
+
+num_layers          = 3    # 0 = auto
+
+run_tsv_sweep       = 0    # 1 = sweep lambda_tsv over {0, 1, 10}
+
+# Hard constraint options (all off by default — existing behaviour unchanged)
+use_hard_tsv             = 0
+max_tsv                  = 999999
+use_critical_wirelength  = 0
+max_critical_wirelength  = 1e18
+run_constraint_sweep     = 0
+
+# ── Thermal mode ──────────────────────────────────────────────────────────────
+#
+# use_power_thermal        = 0  →  penalty = z * module_area  (original area proxy)
+# use_power_thermal        = 0  →  penalty = z * net_degree   (power-aware: modules with
+#                            more connections are treated as hotter; SA prefers to
+#                            place high-degree modules on lower layers near heat sink)
+#
+# Both modes use lambda_thermal as the weight.
+# Increase lambda_thermal (e.g. 5.0) to make thermal placement visible in results.
+use_power_thermal        = 0

@@ -1,0 +1,788 @@
+NumNets: 200
+
+NetDegree: 2
+D07
+D29
+NetDegree: 4
+L14
+D35
+D41
+D05
+NetDegree: 2
+D10
+D23
+NetDegree: 3
+D37
+L12
+D47
+NetDegree: 3
+L07
+D01
+D09
+NetDegree: 3
+L10
+D11
+D24
+NetDegree: 2
+D01
+D35
+NetDegree: 2
+D39
+L07
+NetDegree: 2
+L14
+D03
+NetDegree: 5
+L16
+D43
+D39
+D03
+D26
+NetDegree: 5
+L13
+D09
+D10
+D07
+D01
+NetDegree: 2
+D26
+D35
+NetDegree: 3
+L03
+D29
+D36
+NetDegree: 2
+L15
+D48
+NetDegree: 2
+D02
+L06
+NetDegree: 3
+L15
+D22
+L04
+NetDegree: 2
+L08
+L10
+NetDegree: 2
+L13
+D45
+NetDegree: 2
+D48
+D39
+NetDegree: 3
+L10
+D30
+D37
+NetDegree: 3
+L01
+D23
+D32
+NetDegree: 2
+L10
+D10
+NetDegree: 4
+L08
+D41
+D30
+D39
+NetDegree: 2
+L16
+D21
+NetDegree: 3
+L10
+D32
+D28
+NetDegree: 2
+D19
+D34
+NetDegree: 2
+L16
+D30
+NetDegree: 3
+L16
+D06
+D46
+NetDegree: 3
+L16
+D32
+D08
+NetDegree: 4
+L02
+D47
+D21
+D04
+NetDegree: 2
+L07
+D38
+NetDegree: 3
+D37
+D06
+D17
+NetDegree: 2
+L03
+D16
+NetDegree: 2
+L14
+D35
+NetDegree: 3
+D48
+D30
+D06
+NetDegree: 3
+L08
+D42
+D16
+NetDegree: 2
+L06
+D01
+NetDegree: 2
+D20
+D12
+NetDegree: 3
+L03
+D10
+D22
+NetDegree: 4
+D02
+L13
+D47
+D21
+NetDegree: 2
+D37
+D36
+NetDegree: 2
+L04
+D01
+NetDegree: 3
+L10
+D10
+D29
+NetDegree: 3
+L07
+D48
+D38
+NetDegree: 4
+L05
+D20
+D11
+D22
+NetDegree: 2
+L06
+D42
+NetDegree: 3
+L11
+D41
+D35
+NetDegree: 3
+D44
+D03
+D32
+NetDegree: 3
+L11
+D43
+D32
+NetDegree: 2
+D19
+D30
+NetDegree: 4
+D08
+D36
+D16
+D04
+NetDegree: 2
+L15
+D46
+NetDegree: 3
+L07
+D47
+D40
+NetDegree: 3
+L04
+D29
+D41
+NetDegree: 2
+L15
+D43
+NetDegree: 2
+L11
+D24
+NetDegree: 3
+L01
+D25
+D31
+NetDegree: 2
+D23
+D19
+NetDegree: 2
+L14
+D10
+NetDegree: 3
+D36
+L16
+D18
+NetDegree: 2
+L05
+D01
+NetDegree: 3
+L10
+D01
+D27
+NetDegree: 2
+L05
+D38
+NetDegree: 2
+L13
+D01
+NetDegree: 2
+L06
+D11
+NetDegree: 2
+D33
+D14
+NetDegree: 2
+D48
+D45
+NetDegree: 2
+D14
+D23
+NetDegree: 2
+D26
+D04
+NetDegree: 4
+D19
+D30
+D14
+D37
+NetDegree: 2
+L15
+D01
+NetDegree: 3
+D20
+D41
+D38
+NetDegree: 3
+L03
+D17
+D22
+NetDegree: 3
+L16
+D37
+D12
+NetDegree: 4
+D10
+L05
+L13
+L04
+NetDegree: 2
+D26
+D19
+NetDegree: 2
+L07
+D44
+NetDegree: 3
+L14
+D17
+D30
+NetDegree: 3
+L09
+D10
+D23
+NetDegree: 3
+D18
+D42
+D32
+NetDegree: 5
+L05
+D36
+D47
+D08
+D26
+NetDegree: 2
+L16
+D16
+NetDegree: 4
+L14
+D07
+D24
+D46
+NetDegree: 4
+D06
+D31
+D15
+D27
+NetDegree: 4
+L05
+D38
+D44
+D04
+NetDegree: 3
+D23
+D25
+L07
+NetDegree: 2
+D06
+D31
+NetDegree: 4
+L11
+L01
+D27
+D26
+NetDegree: 2
+D23
+D27
+NetDegree: 4
+D38
+D24
+L04
+D04
+NetDegree: 3
+L15
+D18
+D19
+NetDegree: 3
+L11
+D26
+D03
+NetDegree: 6
+L06
+D44
+D11
+D10
+D29
+D21
+NetDegree: 3
+D09
+D01
+L03
+NetDegree: 3
+L12
+D02
+D25
+NetDegree: 3
+L04
+L01
+D29
+NetDegree: 2
+D35
+D48
+NetDegree: 3
+D41
+D21
+D23
+NetDegree: 2
+L16
+D46
+NetDegree: 2
+D48
+L09
+NetDegree: 4
+L01
+D25
+D29
+D10
+NetDegree: 3
+L15
+D38
+D48
+NetDegree: 2
+L03
+D42
+NetDegree: 3
+L14
+D37
+D29
+NetDegree: 2
+L02
+D37
+NetDegree: 2
+L06
+D41
+NetDegree: 4
+D14
+D22
+D01
+L15
+NetDegree: 2
+L13
+D27
+NetDegree: 2
+D41
+L14
+NetDegree: 6
+L06
+D46
+D24
+D45
+D19
+D20
+NetDegree: 2
+L06
+D23
+NetDegree: 6
+L10
+D46
+D15
+D04
+D03
+L05
+NetDegree: 3
+L12
+L10
+D35
+NetDegree: 3
+D39
+L04
+D07
+NetDegree: 4
+L07
+D40
+D17
+D01
+NetDegree: 5
+L03
+D02
+D03
+D22
+D13
+NetDegree: 3
+D46
+D01
+D03
+NetDegree: 4
+D02
+D30
+D47
+D28
+NetDegree: 3
+L15
+D09
+D37
+NetDegree: 3
+L03
+D36
+D18
+NetDegree: 2
+D39
+L10
+NetDegree: 2
+L15
+D32
+NetDegree: 3
+D45
+D05
+D33
+NetDegree: 4
+L16
+D46
+D29
+D34
+NetDegree: 3
+D25
+L04
+L07
+NetDegree: 5
+L16
+D16
+D48
+D18
+D20
+NetDegree: 2
+D29
+D38
+NetDegree: 6
+D01
+L05
+D11
+D48
+L03
+D36
+NetDegree: 3
+D28
+L02
+D43
+NetDegree: 2
+D03
+D23
+NetDegree: 2
+L14
+D23
+NetDegree: 4
+L05
+D31
+D37
+D13
+NetDegree: 3
+D06
+L01
+D25
+NetDegree: 3
+L09
+D44
+D47
+NetDegree: 4
+L01
+D15
+D26
+D40
+NetDegree: 3
+L05
+D03
+D33
+NetDegree: 4
+D14
+L15
+D30
+D17
+NetDegree: 4
+L15
+D17
+D14
+D28
+NetDegree: 3
+D19
+D02
+D14
+NetDegree: 4
+D04
+D16
+D15
+D25
+NetDegree: 2
+L09
+D36
+NetDegree: 3
+D45
+D15
+D36
+NetDegree: 2
+L07
+D42
+NetDegree: 4
+D44
+D17
+D04
+L13
+NetDegree: 2
+L06
+D28
+NetDegree: 2
+D16
+D30
+NetDegree: 3
+L08
+D07
+D22
+NetDegree: 2
+L11
+D40
+NetDegree: 3
+L05
+D37
+D31
+NetDegree: 5
+L06
+L11
+D47
+D23
+D32
+NetDegree: 2
+L14
+D37
+NetDegree: 2
+D07
+L04
+NetDegree: 2
+L01
+D31
+NetDegree: 2
+L11
+D14
+NetDegree: 3
+L03
+D16
+D33
+NetDegree: 3
+L01
+D01
+D39
+NetDegree: 2
+L12
+D08
+NetDegree: 4
+L06
+D47
+D41
+D02
+NetDegree: 3
+L10
+D16
+D44
+NetDegree: 3
+D10
+L10
+L03
+NetDegree: 3
+L11
+D41
+D14
+NetDegree: 4
+D03
+D36
+D32
+D11
+NetDegree: 4
+D45
+D38
+D33
+D18
+NetDegree: 2
+L11
+D21
+NetDegree: 3
+L02
+D34
+D33
+NetDegree: 2
+L06
+D06
+NetDegree: 6
+L11
+D14
+D39
+D28
+D48
+D20
+NetDegree: 2
+D24
+D46
+NetDegree: 3
+L05
+D16
+D30
+NetDegree: 3
+D11
+D31
+L13
+NetDegree: 3
+L11
+D21
+D08
+NetDegree: 4
+D10
+D22
+D16
+L11
+NetDegree: 3
+D38
+D21
+D24
+NetDegree: 2
+L16
+D31
+NetDegree: 4
+D34
+D07
+D32
+D05
+NetDegree: 3
+L02
+D11
+D14
+NetDegree: 2
+L14
+D36
+NetDegree: 3
+L10
+D20
+D28
+NetDegree: 2
+L13
+D10
+NetDegree: 2
+L05
+D16
+NetDegree: 3
+L10
+D28
+D42
+NetDegree: 4
+L16
+D11
+D08
+D40
+NetDegree: 3
+D10
+D25
+L14
+NetDegree: 3
+D21
+D08
+D24
+NetDegree: 3
+D46
+D34
+D28
+NetDegree: 3
+D10
+D22
+D42
+NetDegree: 6
+D38
+D16
+L02
+D24
+L05
+L03
+NetDegree: 3
+L05
+D25
+D17
+NetDegree: 3
+D34
+D21
+L10
+NetDegree: 2
+D34
+D46
+NetDegree: 2
+L14
+D08
+NetDegree: 4
+L11
+D01
+L02
+D39
+NetDegree: 5
+L03
+L06
+D28
+D25
+L15
+NetDegree: 2
+L10
+D03
+NetDegree: 3
+D17
+D10
+D22
+NetDegree: 2
+L11
+D17
+NetDegree: 2
+L09
+D21
+NetDegree: 2
+L10
+D06
+NetDegree: 6
+D01
+D39
+D10
+D16
+L06
+D19
+NetDegree: 3
+D38
+D05
+D03
